@@ -169,7 +169,7 @@ in
       security.pam.services.su.requireWheel = true;
 
       # R34 — Restrict cron to authorized users
-      services.cron.allowedUsers = [ "root" ];
+      services.cron.enable = lib.mkDefault false;
 
       # R39 — Disable unnecessary services
       services.avahi.enable = lib.mkDefault false;
